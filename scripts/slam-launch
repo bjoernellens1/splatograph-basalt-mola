@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eo pipefail
+source /opt/ros/${ROS_DISTRO:-jazzy}/setup.bash
+
+MOLA_CONFIG=${MOLA_CONFIG:-/opt/ros/jazzy/share/mola_lidar_odometry/mola-cli-launchs/lidar_odometry_ros2.yaml}
+
+exec mola-cli ${MOLA_CONFIG}
