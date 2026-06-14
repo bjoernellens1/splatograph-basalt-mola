@@ -38,6 +38,13 @@ Default input/output topics are documented in `config/default.yaml`. Provider ou
 - Platform: `linux/amd64`
 - Runtime policy: CPU/AMD-compatible, no NVIDIA runtime dependency
 
+## Ecosystem
+
+This is part of the **Splatograph** streaming 3DGS stack. See
+[bjoernellens1/splatograph/docs/ECOSYSTEM_CONTRIBUTIONS.md](https://github.com/bjoernellens1/splatograph/blob/main/docs/ECOSYSTEM_CONTRIBUTIONS.md)
+for the full dependency graph, per-repo contributions, and AMD/ROCm
+(gfx1151) + NVIDIA/CUDA port notes.
+
 ## Jazzy Basalt Note
 
 `MOLAorg/mola_vision` `develop@7a1252c33c71de2def6d46866106d4b5ab925849` was evaluated for a source-built Basalt/VIO image, but it does not currently compile against Jazzy's packaged MRPT headers. The observed blockers are MRPT image API/header drift around `mrpt/img/CImagePyramid.h`, `mrpt/img/camera_geometry.h`, and `CImage::extract_patch`. This repository therefore ships the supported Jazzy binary MOLA stack instead of a broken source-build VIO image.
